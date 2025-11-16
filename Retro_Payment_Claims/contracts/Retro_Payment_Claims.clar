@@ -382,7 +382,6 @@
 )
 
 ;; Verification helper
-
 (define-public (verify-claimant
   (period-id uint)
   (claimant principal)
