@@ -55,7 +55,6 @@
     claim-type: (string-ascii 50)
   }
 )
-
 ;; Claim count per user per period
 (define-map user-claim-count
   {period-id: uint, claimant: principal}
